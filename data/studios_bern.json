@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-26T16:15:35.524317+00:00",
+  "last_updated": "2026-11-30T18:04:38.698470+00:00",
   "studios": [
     {
       "id": "yama-yoga-bern",
@@ -41,10 +41,10 @@
       "lng": 7.453,
       "active": true,
       "classes": [],
-      "scrape_status": "scraped",
+      "scrape_status": "no_data",
       "last_scraped": "2026-11-26T16:08:44.138806+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:08:47.271206+00:00",
+        "last_scraped": "2026-11-30T18:00:55.988338+00:00",
         "last_price_check": "2026-03-27T17:21:56.618561+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -61,7 +61,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yamabern.ch/plans-pricing",
-        "last_checked": "2026-11-26T16:08:47.271164+00:00"
+        "last_checked": "2026-11-30T18:00:55.988319+00:00"
       }
     },
     {
@@ -112,8 +112,8 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:08:57.309566+00:00",
-        "last_price_check": "2026-11-26T16:08:57.309566+00:00",
+        "last_scraped": "2026-11-30T18:01:05.769030+00:00",
+        "last_price_check": "2026-11-30T18:01:05.769030+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -129,7 +129,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-carmen.ch",
-        "last_checked": "2026-11-26T16:08:57.309435+00:00",
+        "last_checked": "2026-11-30T18:01:05.768898+00:00",
         "abo": 30.0
       }
     },
@@ -181,13 +181,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogaluna.ch/preise",
-        "last_checked": "2026-11-26T16:09:02.609344+00:00"
+        "last_checked": "2026-11-30T18:01:10.847904+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:08:58.164872+00:00",
+      "last_scraped": "2026-11-30T18:01:06.710085+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:09:02.609396+00:00",
-        "last_price_check": "2026-11-26T16:09:02.609396+00:00",
+        "last_scraped": "2026-11-30T18:01:10.847950+00:00",
+        "last_price_check": "2026-11-30T18:01:10.847950+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -249,9 +249,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:09:03.470271+00:00",
+      "last_scraped": "2026-11-30T18:01:12.413479+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:09:11.779895+00:00",
+        "last_scraped": "2026-11-30T18:01:22.346373+00:00",
         "last_price_check": "2026-03-27T17:22:01.777706+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -266,7 +266,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://svarupa.com/event/2026-05-10/handstand-workshop/",
-        "last_checked": "2026-11-26T16:09:11.779872+00:00"
+        "last_checked": "2026-11-30T18:01:22.346356+00:00"
       }
     },
     {
@@ -312,7 +312,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:09:16.417893+00:00",
+        "last_scraped": "2026-11-30T18:01:26.408032+00:00",
         "last_price_check": "2026-03-27T12:36:34.245157+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -327,7 +327,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogveda.ch/",
-        "last_checked": "2026-11-26T16:09:16.417876+00:00"
+        "last_checked": "2026-11-30T18:01:26.408015+00:00"
       }
     },
     {
@@ -371,13 +371,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.iyengar-yoga-bern.ch/angebot",
-        "last_checked": "2026-11-26T16:09:19.784267+00:00",
+        "last_checked": "2026-11-30T18:01:30.812832+00:00",
         "trial": 25.0,
         "single": 35.0
       },
       "_meta": {
-        "last_scraped": "2026-11-26T16:09:19.784315+00:00",
-        "last_price_check": "2026-11-26T16:09:19.784315+00:00",
+        "last_scraped": "2026-11-30T18:01:30.812885+00:00",
+        "last_price_check": "2026-11-30T18:01:30.812885+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -431,7 +431,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:11.123044+00:00",
+        "last_scraped": "2026-11-30T18:02:18.222961+00:00",
         "last_price_check": "2026-09-28T12:35:24.631906+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -446,7 +446,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-bern.ch",
-        "last_checked": "2026-11-26T16:10:11.123029+00:00",
+        "last_checked": "2026-11-30T18:02:18.222946+00:00",
         "single": 35.0
       }
     },
@@ -487,7 +487,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:14.909911+00:00",
+        "last_scraped": "2026-11-30T18:02:22.509148+00:00",
         "last_price_check": "2026-03-27T17:22:24.778019+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -505,7 +505,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.hotyogachristophherren.ch/angebot-yoga-infrarot",
-        "last_checked": "2026-11-26T16:10:14.909894+00:00"
+        "last_checked": "2026-11-30T18:02:22.509128+00:00"
       }
     },
     {
@@ -587,12 +587,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.hothausyoga.com/pricing",
-        "last_checked": "2026-11-26T16:10:20.196231+00:00"
+        "last_checked": "2026-11-30T18:02:26.941268+00:00"
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:20.196285+00:00",
-        "last_price_check": "2026-11-26T16:10:20.196285+00:00",
+        "last_scraped": "2026-11-30T18:02:26.941338+00:00",
+        "last_price_check": "2026-11-30T18:02:26.941338+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -638,7 +638,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:10:21.592429+00:00",
+      "last_scraped": "2026-11-30T18:02:28.128513+00:00",
       "detected_booking_links": [
         {
           "platform": "mindbody",
@@ -646,7 +646,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:33.316146+00:00",
+        "last_scraped": "2026-11-30T18:02:40.435257+00:00",
         "last_price_check": "2026-03-27T17:22:26.801766+00:00",
         "scrape_status": "scraped",
         "booking_links": [
@@ -666,7 +666,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogamarket.ch/workshop",
-        "last_checked": "2026-11-26T16:10:33.316125+00:00"
+        "last_checked": "2026-11-30T18:02:40.435239+00:00"
       }
     },
     {
@@ -765,391 +765,439 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:10:34.489680+00:00",
+      "last_scraped": "2026-11-30T18:02:41.583302+00:00",
       "detected_booking_links": [
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Open 75mins on 23 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Open 75mins on 30 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 75 on 23 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 75 on 30 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open 60mins on 23 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open 60mins on 30 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 60mins on 23 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 60mins on 30 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 23 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 30 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=YogaDose for Women to de-stress on 24 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+          "url": "mailto:?\n                               &SUBJECT=YogaDose for Women to de-stress on 1 December at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Yoga Sangraha on 24 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+          "url": "mailto:?\n                               &SUBJECT=Yoga Sangraha on 1 December at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti \"Spiritual Warrior\" on 24 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti \"Spiritual Warrior\" on 1 December at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 25 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+          "url": "mailto:?\n                               &SUBJECT=Yoga Nidra Special Dezember on 1 December at 19:45\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open on 25 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 2 December at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Yoga Open on 26 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open on 2 December at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Spiritual Warrior (75 Min.) mit Myri / Caro on 27 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+          "url": "mailto:?\n                               &SUBJECT=Yoga Open on 3 December at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Open on 28 November at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Spiritual Warrior (75 Min.) mit Myri / Caro on 4 December at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Iyengar inspired yoga in Ukrainian language on 28 November at 14:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Open on 5 December at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 29 November at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+          "url": "mailto:?\n                               &SUBJECT=Iyengar inspired yoga in Ukrainian language on 5 December at 14:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
         },
         {
           "platform": "momoyoga",
-          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open. on 29 November at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+          "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 6 December at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
         },
         {
           "platform": "momoyoga",
-          "url": "https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open. on 6 December at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "mailto:?\n                               &SUBJECT=Yoga Sutra of Patanjali chanting group. on 6 December at 12:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+        },
+        {
+          "platform": "momoyoga",
+          "url": "https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
         },
         {
           "platform": "momoyoga",
@@ -1157,393 +1205,441 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:43.989581+00:00",
+        "last_scraped": "2026-11-30T18:02:51.385796+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Open 75mins on 23 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Open 75mins on 30 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/26146720/Jivamukti-Open-75mins"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/26146721/Jivamukti-Open-75mins"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 75 on 23 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 75 on 30 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/34395793/ONLINE-Jivamukti-Open-75"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/34395794/ONLINE-Jivamukti-Open-75"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open 60mins on 23 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open 60mins on 30 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23556931/Jivamukti-Yoga-Open-60mins"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23651214/Jivamukti-Yoga-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 60mins on 23 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open 60mins on 30 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/25552457/ONLINE-Jivamukti-Open-60mins"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/25552458/ONLINE-Jivamukti-Open-60mins"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 23 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 30 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23556341/Jivamukti-Yoga-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23650607/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=YogaDose for Women to de-stress on 24 November at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+            "url": "mailto:?\n                               &SUBJECT=YogaDose for Women to de-stress on 1 December at 09:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/27157215/YogaDose-for-Women-to-de-stress"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/27157216/YogaDose-for-Women-to-de-stress"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Yoga Sangraha on 24 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+            "url": "mailto:?\n                               &SUBJECT=Yoga Sangraha on 1 December at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/29277862/Yoga-Sangraha"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/29277863/Yoga-Sangraha"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti \"Spiritual Warrior\" on 24 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti \"Spiritual Warrior\" on 1 December at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/26091642/Jivamukti-Spiritual-Warrior"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/26091643/Jivamukti-Spiritual-Warrior"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 25 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+            "url": "mailto:?\n                               &SUBJECT=Yoga Nidra Special Dezember on 1 December at 19:45\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23588919/Jivamukti-Yoga-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/31188398/Yoga-Nidra-Special-Dezember"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open on 25 November at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 2 December at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23589462/ONLINE-Jivamukti-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23677285/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Yoga Open on 26 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open on 2 December at 18:30\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23609193/Yoga-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23677817/ONLINE-Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Spiritual Warrior (75 Min.) mit Myri / Caro on 27 November at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+            "url": "mailto:?\n                               &SUBJECT=Yoga Open on 3 December at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/26570992/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23692265/Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Open on 28 November at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Spiritual Warrior (75 Min.) mit Myri / Caro on 4 December at 12:15\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/27107205/Jivamukti-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/26570993/Jivamukti-Spiritual-Warrior-75-Min-mit-Myri-Caro"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Iyengar inspired yoga in Ukrainian language on 28 November at 14:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Open on 5 December at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/28217342/Iyengar-inspired-yoga-in-Ukrainian-language"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/27107206/Jivamukti-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 29 November at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+            "url": "mailto:?\n                               &SUBJECT=Iyengar inspired yoga in Ukrainian language on 5 December at 14:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23640627/Jivamukti-Yoga-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/28217343/Iyengar-inspired-yoga-in-Ukrainian-language"
           },
           {
             "platform": "momoyoga",
-            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open. on 29 November at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+            "url": "mailto:?\n                               &SUBJECT=Jivamukti Yoga Open on 6 December at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
           },
           {
             "platform": "momoyoga",
-            "url": "https://www.momoyoga.com/hrdayambern/lesson/23640640/ONLINE-Jivamukti-Open"
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23721604/Jivamukti-Yoga-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "mailto:?\n                               &SUBJECT=ONLINE Jivamukti Open. on 6 December at 10:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/23721617/ONLINE-Jivamukti-Open"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "mailto:?\n                               &SUBJECT=Yoga Sutra of Patanjali chanting group. on 6 December at 12:00\n                               &BODY=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://twitter.com/intent/tweet?url=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://api.whatsapp.com/send?text=https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
+          },
+          {
+            "platform": "momoyoga",
+            "url": "https://www.momoyoga.com/hrdayambern/lesson/29342293/Yoga-Sutra-of-Patanjali-chanting-group"
           },
           {
             "platform": "momoyoga",
@@ -1559,7 +1655,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://hrdayam.ch",
-        "last_checked": "2026-11-26T16:10:43.989566+00:00",
+        "last_checked": "2026-11-30T18:02:51.385776+00:00",
         "notes": "Pay-what-you-can (non-profit)"
       }
     },
@@ -1601,7 +1697,7 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:51.190402+00:00",
+        "last_scraped": "2026-11-30T18:02:59.083046+00:00",
         "last_price_check": "2026-03-27T17:22:59.022599+00:00",
         "scrape_status": "scraped",
         "booking_links": [
@@ -1665,9 +1761,9 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.eversports.ch/s/inside-outside-yoga-pilates-and-more",
-        "last_checked": "2026-11-26T16:10:51.190383+00:00"
+        "last_checked": "2026-11-30T18:02:59.083026+00:00"
       },
-      "last_scraped": "2026-11-26T16:10:45.167855+00:00",
+      "last_scraped": "2026-11-30T18:02:52.661447+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -1786,7 +1882,7 @@
       "classes": [],
       "scrape_status": "blocked",
       "_meta": {
-        "last_scraped": "2026-11-26T16:10:55.134737+00:00",
+        "last_scraped": "2026-11-30T18:03:02.794711+00:00",
         "last_price_check": null,
         "scrape_status": "blocked",
         "booking_links": [],
@@ -1804,7 +1900,7 @@
         "drop_in": 30,
         "verified": true,
         "source": "https://open-yoga.ch",
-        "last_checked": "2026-11-26T16:10:55.134723+00:00",
+        "last_checked": "2026-11-30T18:03:02.794694+00:00",
         "notes": "75min CHF 30. 11er-Abo 75min CHF 300. 6mo unlimited CHF 1150. Reduced rates for students/seniors."
       },
       "last_scraped": null
@@ -1848,7 +1944,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:11:02.277112+00:00",
+        "last_scraped": "2026-11-30T18:03:09.085977+00:00",
         "last_price_check": "2026-03-27T12:36:34.246791+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -1862,7 +1958,7 @@
         "currency": "CHF",
         "verified": false,
         "source": "https://origin8.ch",
-        "last_checked": "2026-11-26T16:11:02.277090+00:00",
+        "last_checked": "2026-11-30T18:03:09.085960+00:00",
         "notes": "Einstiegstraining CHF 90 (one-time). Online CHF 20/session. Currently on pause."
       },
       "last_scraped": "2026-04-07T01:13:15.000839+00:00"
@@ -1907,7 +2003,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:11:05.698085+00:00",
+        "last_scraped": "2026-11-30T18:03:12.939618+00:00",
         "last_price_check": null,
         "scrape_status": "no_data",
         "booking_links": [],
@@ -1961,8 +2057,8 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:11:09.493151+00:00",
-        "last_price_check": "2026-11-26T16:11:09.493151+00:00",
+        "last_scraped": "2026-11-30T18:03:18.564005+00:00",
+        "last_price_check": "2026-11-30T18:03:18.564005+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -1976,7 +2072,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.natha-yoga-schweiz.ch",
-        "last_checked": "2026-11-26T16:11:09.493091+00:00",
+        "last_checked": "2026-11-30T18:03:18.563937+00:00",
         "abo": 300.0
       }
     },
@@ -2020,12 +2116,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogabern.ch/de/kurse",
-        "last_checked": "2026-11-26T16:11:20.656157+00:00"
+        "last_checked": "2026-11-30T18:03:28.786385+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:11:10.856164+00:00",
+      "last_scraped": "2026-11-30T18:03:19.688736+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:11:20.656172+00:00",
+        "last_scraped": "2026-11-30T18:03:28.786405+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2076,12 +2172,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.vayamyoga.com/preise",
-        "last_checked": "2026-11-26T16:11:25.259173+00:00"
+        "last_checked": "2026-11-30T18:03:34.002657+00:00"
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:11:25.259234+00:00",
-        "last_price_check": "2026-11-26T16:11:25.259234+00:00",
+        "last_scraped": "2026-11-30T18:03:34.002708+00:00",
+        "last_price_check": "2026-11-30T18:03:34.002708+00:00",
         "scrape_status": "no_data",
         "booking_links": [
           {
@@ -2136,17 +2232,17 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:11:25.522378+00:00",
+      "last_scraped": "2026-11-30T18:03:34.445056+00:00",
       "pricing": {
         "single": null,
         "currency": "CHF",
         "verified": true,
         "source": "https://www.devi-yoga-health.ch/prices",
-        "last_checked": "2026-11-26T16:11:28.686062+00:00",
+        "last_checked": "2026-11-30T18:03:38.277656+00:00",
         "abo": 195.0
       },
       "_meta": {
-        "last_scraped": "2026-11-26T16:11:28.686075+00:00",
+        "last_scraped": "2026-11-30T18:03:38.277673+00:00",
         "last_price_check": "2026-09-28T12:36:43.439210+00:00",
         "scrape_status": "scraped",
         "booking_links": [
@@ -2200,10 +2296,10 @@
       "lng": 7.439,
       "active": true,
       "classes": [],
-      "scrape_status": "no_data",
-      "last_scraped": "2026-11-23T17:05:18.058599+00:00",
+      "scrape_status": "scraped",
+      "last_scraped": "2026-11-30T18:03:39.685982+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:14:46.423619+00:00",
+        "last_scraped": "2026-11-30T18:03:47.169694+00:00",
         "last_price_check": "2026-03-27T17:23:26.529290+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2218,7 +2314,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.innerlightacademy.ch/preise",
-        "last_checked": "2026-11-26T16:14:46.423602+00:00"
+        "last_checked": "2026-11-30T18:03:47.169677+00:00"
       }
     },
     {
@@ -2263,14 +2359,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-and-more.ch",
-        "last_checked": "2026-11-26T16:14:50.935155+00:00",
+        "last_checked": "2026-11-30T18:03:51.828894+00:00",
         "card_10": 250.0,
         "abo": 300.0
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:14:50.935255+00:00",
-        "last_price_check": "2026-11-26T16:14:50.935255+00:00",
+        "last_scraped": "2026-11-30T18:03:51.828957+00:00",
+        "last_price_check": "2026-11-30T18:03:51.828957+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -2320,9 +2416,9 @@
       "lng": 7.631,
       "active": true,
       "classes": [],
-      "scrape_status": "scraped",
+      "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-26T16:14:59.743481+00:00",
+        "last_scraped": "2026-11-30T18:03:58.963518+00:00",
         "last_price_check": "2026-03-27T17:23:28.091124+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2340,7 +2436,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://energieyoga.ch/b3b.html",
-        "last_checked": "2026-11-26T16:14:59.743465+00:00"
+        "last_checked": "2026-11-30T18:03:58.963500+00:00"
       },
       "last_scraped": "2026-11-26T16:14:52.136853+00:00"
     },
@@ -2393,11 +2489,11 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://soulspace-koeniz.ch/preise-abos",
-        "last_checked": "2026-11-26T16:15:04.796892+00:00"
+        "last_checked": "2026-11-30T18:04:04.624958+00:00"
       },
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-26T16:15:04.796907+00:00",
+        "last_scraped": "2026-11-30T18:04:04.624974+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -2455,7 +2551,7 @@
           "schedule": "https://www.eversports.ch/s/soulspace-koeniz"
         }
       },
-      "last_scraped": "2026-11-26T16:15:00.241418+00:00",
+      "last_scraped": "2026-11-30T18:04:00.160958+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -2551,9 +2647,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:15:06.115961+00:00",
+      "last_scraped": "2026-11-30T18:04:06.213537+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:15:14.988236+00:00",
+        "last_scraped": "2026-11-30T18:04:17.568617+00:00",
         "last_price_check": "2026-03-27T12:59:43.521691+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2570,7 +2666,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-room.ch/preise",
-        "last_checked": "2026-11-26T16:15:14.988219+00:00"
+        "last_checked": "2026-11-30T18:04:17.568595+00:00"
       }
     },
     {
@@ -2618,7 +2714,7 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-26T16:15:19.204083+00:00",
+        "last_scraped": "2026-11-30T18:04:22.713190+00:00",
         "last_price_check": "2026-03-27T12:59:52.118692+00:00",
         "scrape_status": "scraped",
         "booking_links": [
@@ -2684,9 +2780,9 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogabude.ch/abo-preise",
-        "last_checked": "2026-11-26T16:15:19.204068+00:00"
+        "last_checked": "2026-11-30T18:04:22.713171+00:00"
       },
-      "last_scraped": "2026-11-26T16:15:15.609647+00:00",
+      "last_scraped": "2026-11-30T18:04:18.821545+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -2779,9 +2875,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-26T16:15:20.540438+00:00",
+      "last_scraped": "2026-11-30T18:04:24.259081+00:00",
       "_meta": {
-        "last_scraped": "2026-11-26T16:15:35.524290+00:00",
+        "last_scraped": "2026-11-30T18:04:38.698441+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
