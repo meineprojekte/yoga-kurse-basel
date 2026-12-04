@@ -1213,5 +1213,77 @@
     "old_value": 10,
     "new_value": 30.0,
     "source": "https://www.jyotiyoga.ch"
+  },
+  {
+    "timestamp": "2026-12-04T06:38:50.692697+00:00",
+    "studio_id": "niyama",
+    "canton": "basel",
+    "field": "pricing.abo",
+    "old_value": 100.0,
+    "new_value": 40.0,
+    "source": "https://www.niyama-yoga.ch/en/start/preise"
+  },
+  {
+    "timestamp": "2026-12-04T07:12:03.178198+00:00",
+    "studio_id": "bikram-yoga-zuerich",
+    "canton": "zurich",
+    "field": "pricing.abo",
+    "old_value": 150.0,
+    "new_value": 89.0,
+    "source": "https://www.bikramyoga.ch"
+  },
+  {
+    "timestamp": "2026-12-04T07:14:48.208019+00:00",
+    "studio_id": "yoga-in-a-bag-altstetten",
+    "canton": "zurich",
+    "field": "pricing.single",
+    "old_value": 35.0,
+    "new_value": 315.0,
+    "source": "https://yogainabag.com/preise"
+  },
+  {
+    "timestamp": "2026-12-04T07:14:48.208051+00:00",
+    "studio_id": "yoga-in-a-bag-altstetten",
+    "canton": "zurich",
+    "field": "pricing.monthly",
+    "old_value": 260.0,
+    "new_value": 250.0,
+    "source": "https://yogainabag.com/preise"
+  },
+  {
+    "timestamp": "2026-12-04T07:14:57.231050+00:00",
+    "studio_id": "yoga-in-a-bag-albisrieden",
+    "canton": "zurich",
+    "field": "pricing.single",
+    "old_value": 35.0,
+    "new_value": 315.0,
+    "source": "https://yogainabag.com/preise"
+  },
+  {
+    "timestamp": "2026-12-04T07:14:57.231085+00:00",
+    "studio_id": "yoga-in-a-bag-albisrieden",
+    "canton": "zurich",
+    "field": "pricing.monthly",
+    "old_value": 260.0,
+    "new_value": 250.0,
+    "source": "https://yogainabag.com/preise"
+  },
+  {
+    "timestamp": "2026-12-04T07:17:12.133652+00:00",
+    "studio_id": "yoga-in-a-bag-winterthur",
+    "canton": "zurich",
+    "field": "pricing.single",
+    "old_value": 35.0,
+    "new_value": 315.0,
+    "source": "https://yogainabag.com/preise"
+  },
+  {
+    "timestamp": "2026-12-04T07:17:12.133684+00:00",
+    "studio_id": "yoga-in-a-bag-winterthur",
+    "canton": "zurich",
+    "field": "pricing.monthly",
+    "old_value": 260.0,
+    "new_value": 250.0,
+    "source": "https://yogainabag.com/preise"
   }
 ]

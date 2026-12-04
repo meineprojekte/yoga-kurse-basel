@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T18:16:39.587481+00:00",
+  "last_updated": "2026-12-04T06:57:16.210179+00:00",
   "studios": [
     {
       "id": "yogastudio-luzern",
@@ -43,8 +43,8 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:13:27.335333+00:00",
-        "last_price_check": "2026-11-30T18:13:27.335333+00:00",
+        "last_scraped": "2026-12-04T06:54:05.777113+00:00",
+        "last_price_check": "2026-12-04T06:54:05.777113+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -59,7 +59,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogastudio.ch/preise",
-        "last_checked": "2026-11-30T18:13:27.335267+00:00",
+        "last_checked": "2026-12-04T06:54:05.777058+00:00",
         "monthly": 80.0,
         "abo": 110.0,
         "card_10": null
@@ -126,10 +126,10 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.livlab.ch/en/prices",
-        "last_checked": "2026-11-30T18:13:36.283035+00:00"
+        "last_checked": "2026-12-04T06:54:14.943878+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:13:28.402146+00:00",
+      "last_scraped": "2026-12-04T06:54:06.759177+00:00",
       "detected_booking_links": [
         {
           "platform": "mindbody",
@@ -141,7 +141,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:13:36.283052+00:00",
+        "last_scraped": "2026-12-04T06:54:14.943896+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -205,13 +205,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://ashtanga-luzern.ch",
-        "last_checked": "2026-11-30T18:13:46.308173+00:00",
+        "last_checked": "2026-12-04T06:54:25.372822+00:00",
         "single": 34.0,
         "trial": 20.0,
         "monthly": 150.0
       },
       "_meta": {
-        "last_scraped": "2026-11-30T18:13:46.308190+00:00",
+        "last_scraped": "2026-12-04T06:54:25.372843+00:00",
         "last_price_check": "2026-10-29T12:17:47.045679+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -262,18 +262,10 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-30T18:13:51.725911+00:00",
+        "last_scraped": "2026-12-04T06:54:29.920359+00:00",
         "last_price_check": "2026-03-27T13:16:17.496382+00:00",
         "scrape_status": "scraped",
         "booking_links": [
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -289,10 +281,6 @@
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
           },
           {
             "platform": "eversports",
@@ -326,18 +314,10 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://originalhotyoga.net/",
-        "last_checked": "2026-11-30T18:13:51.725896+00:00"
+        "last_checked": "2026-12-04T06:54:29.920340+00:00"
       },
-      "last_scraped": "2026-11-30T18:13:47.484065+00:00",
+      "last_scraped": "2026-12-04T06:54:26.439828+00:00",
       "detected_booking_links": [
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -353,10 +333,6 @@
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
         },
         {
           "platform": "eversports",
@@ -431,12 +407,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://mii-ruum.ch",
-        "last_checked": "2026-11-30T18:13:58.685613+00:00",
+        "last_checked": "2026-12-04T06:54:36.545990+00:00",
         "abo": 33.0
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:13:58.685632+00:00",
+        "last_scraped": "2026-12-04T06:54:36.546011+00:00",
         "last_price_check": "2026-10-05T13:27:52.718988+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -487,7 +463,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:14:04.676615+00:00",
+        "last_scraped": "2026-12-04T06:54:41.974472+00:00",
         "last_price_check": null,
         "scrape_status": "no_data",
         "booking_links": [],
@@ -540,14 +516,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://studiofayo.com",
-        "last_checked": "2026-11-30T18:14:28.748621+00:00",
+        "last_checked": "2026-12-04T06:55:04.627910+00:00",
         "monthly": 300.0
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:14:07.145740+00:00",
+      "last_scraped": "2026-12-04T06:54:44.521096+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:14:28.748692+00:00",
-        "last_price_check": "2026-11-30T18:14:28.748692+00:00",
+        "last_scraped": "2026-12-04T06:55:04.627996+00:00",
+        "last_price_check": "2026-12-04T06:55:04.627996+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -605,7 +581,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:14:40.494347+00:00",
+        "last_scraped": "2026-12-04T06:55:17.114807+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -627,7 +603,7 @@
         "drop_in": 35,
         "verified": true,
         "source": "https://yogasitz.ch",
-        "last_checked": "2026-11-30T18:14:40.494330+00:00",
+        "last_checked": "2026-12-04T06:55:17.114786+00:00",
         "notes": "10er Hatha Flow CHF 320, InBalance CHF 300. 20er Hatha CHF 580. 7-month validity."
       }
     },
@@ -673,19 +649,19 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:14:41.718714+00:00",
+      "last_scraped": "2026-12-04T06:55:18.256906+00:00",
       "pricing": {
         "currency": "CHF",
         "single": 27,
         "trial": 25.0,
         "verified": true,
         "source": "https://www.yogaschuleluzern.ch",
-        "last_checked": "2026-11-30T18:14:50.158760+00:00",
+        "last_checked": "2026-12-04T06:55:25.659851+00:00",
         "notes": "CHF 27-30/lesson per quarter"
       },
       "_meta": {
-        "last_scraped": "2026-11-30T18:14:50.158851+00:00",
-        "last_price_check": "2026-11-30T18:14:50.158851+00:00",
+        "last_scraped": "2026-12-04T06:55:25.659930+00:00",
+        "last_price_check": "2026-12-04T06:55:25.659930+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -740,13 +716,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogaraum-luzern.ch",
-        "last_checked": "2026-11-30T18:15:08.665790+00:00"
+        "last_checked": "2026-12-04T06:55:45.855041+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:14:55.218908+00:00",
+      "last_scraped": "2026-12-04T06:55:30.798529+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:15:08.665865+00:00",
-        "last_price_check": "2026-11-30T18:15:08.665865+00:00",
+        "last_scraped": "2026-12-04T06:55:45.855128+00:00",
+        "last_price_check": "2026-12-04T06:55:45.855128+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -805,11 +781,11 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogamitherz.com/Angebot/Preise/",
-        "last_checked": "2026-11-30T18:15:15.249028+00:00"
+        "last_checked": "2026-12-04T06:55:51.972932+00:00"
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:15:15.249045+00:00",
+        "last_scraped": "2026-12-04T06:55:51.972952+00:00",
         "last_price_check": null,
         "scrape_status": "no_data",
         "booking_links": [],
@@ -862,12 +838,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.derraum.ch/yoga-kurse-mit-verena-naepflin-in-horw/",
-        "last_checked": "2026-11-30T18:15:41.721346+00:00"
+        "last_checked": "2026-12-04T06:56:21.352340+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:15:17.530168+00:00",
+      "last_scraped": "2026-12-04T06:55:55.498431+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:15:41.721364+00:00",
+        "last_scraped": "2026-12-04T06:56:21.352361+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -916,9 +892,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:15:42.405719+00:00",
+      "last_scraped": "2026-12-04T06:56:22.126591+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:16:03.651504+00:00",
+        "last_scraped": "2026-12-04T06:56:41.520369+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -933,7 +909,7 @@
         "trial": 20,
         "verified": true,
         "source": "https://yoga-kundalini.net",
-        "last_checked": "2026-11-30T18:16:03.651488+00:00",
+        "last_checked": "2026-12-04T06:56:41.520346+00:00",
         "notes": "12-class block CHF 360 (CHF 30/class). Trial CHF 20. Student 20% off."
       }
     },
@@ -976,11 +952,11 @@
       "lng": 8.31,
       "active": true,
       "classes": [],
-      "scrape_status": "scraped",
+      "scrape_status": "no_data",
       "last_scraped": "2026-11-30T18:16:04.238381+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:16:09.395323+00:00",
-        "last_price_check": "2026-11-30T18:16:09.395323+00:00",
+        "last_scraped": "2026-12-04T06:56:46.915486+00:00",
+        "last_price_check": "2026-12-04T06:56:46.915486+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -994,7 +970,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.pureyouyoga.ch",
-        "last_checked": "2026-11-30T18:16:09.395237+00:00",
+        "last_checked": "2026-12-04T06:56:46.915407+00:00",
         "abo": 25.0
       }
     },
@@ -1044,35 +1020,427 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:16:11.797855+00:00",
+      "last_scraped": "2026-12-04T06:56:49.145288+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:16:34.893892+00:00",
+        "last_scraped": "2026-12-04T06:57:11.959479+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
           {
             "platform": "eversports",
-            "url": "https://www.eversports.ch/org/activity/0943e2cb-e6bf-4abe-bf84-2f50dda6a346"
+            "url": "https://www.eversports.ch/org/activity/d62830e9-3e2e-443e-9bf0-50d01671fef3"
           },
           {
             "platform": "eversports",
-            "url": "https://www.eversports.ch/org/activity/0943e2cb-e6bf-4abe-bf84-2f50dda6a346"
+            "url": "https://www.eversports.ch/org/activity/d62830e9-3e2e-443e-9bf0-50d01671fef3"
           },
           {
             "platform": "eversports",
-            "url": "https://www.eversports.ch/org/activity/2320a161-e6ae-479e-8367-4c9f9fb75793"
+            "url": "https://www.eversports.ch/org/activity/fab3e0fb-fec9-4be9-b80c-13a160e3f81c"
           },
           {
             "platform": "eversports",
-            "url": "https://www.eversports.ch/org/activity/2320a161-e6ae-479e-8367-4c9f9fb75793"
+            "url": "https://www.eversports.ch/org/activity/fab3e0fb-fec9-4be9-b80c-13a160e3f81c"
           },
           {
             "platform": "eversports",
-            "url": "https://www.eversports.ch/e/workshop/bQnNex-"
+            "url": "https://www.eversports.ch/org/activity/467c0a2f-be72-4f36-9b41-1e68914ddb46"
           },
           {
             "platform": "eversports",
-            "url": "https://www.eversports.ch/e/workshop/bQnNex-"
+            "url": "https://www.eversports.ch/org/activity/467c0a2f-be72-4f36-9b41-1e68914ddb46"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/46aef87c-e7c6-4bba-8dcd-88b13adf7a80"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/46aef87c-e7c6-4bba-8dcd-88b13adf7a80"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/485ab90d-ce35-4c38-af7e-bdf6e52bff03"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/485ab90d-ce35-4c38-af7e-bdf6e52bff03"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/518edeec-9f69-4edb-b239-e608a4871eed"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/518edeec-9f69-4edb-b239-e608a4871eed"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/a946221e-e9b9-4017-bf96-20f0ff4f61ca"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/a946221e-e9b9-4017-bf96-20f0ff4f61ca"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/e8b81ea9-caf2-4787-88a5-facbd6367d16"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/e8b81ea9-caf2-4787-88a5-facbd6367d16"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/6a564a80-5591-4c5b-b5f6-e0084ac51a77"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/6a564a80-5591-4c5b-b5f6-e0084ac51a77"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/bed52f71-2521-4416-833f-e5d2b90ab471"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/bed52f71-2521-4416-833f-e5d2b90ab471"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/95b287aa-abd2-466c-9fb5-503c3bc199ac"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/95b287aa-abd2-466c-9fb5-503c3bc199ac"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/dd97315b-15ae-4877-86e3-774db203c372"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/dd97315b-15ae-4877-86e3-774db203c372"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/8e8912c4-70a7-434d-aa28-594fb6abe32d"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/8e8912c4-70a7-434d-aa28-594fb6abe32d"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/1596b765-33f9-4041-b03c-002f4f544c41"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/1596b765-33f9-4041-b03c-002f4f544c41"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/2aab6a27-f0f1-4077-90d0-170acc137469"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/2aab6a27-f0f1-4077-90d0-170acc137469"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/34181379-5e4b-4dd2-a125-c67ee5f38786"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/34181379-5e4b-4dd2-a125-c67ee5f38786"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/802b9b39-f243-452c-adc2-d35ed8a1aafd"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/802b9b39-f243-452c-adc2-d35ed8a1aafd"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/bcbdfd54-565e-44fb-9f29-7f4a6ae56f92"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/bcbdfd54-565e-44fb-9f29-7f4a6ae56f92"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/cf4be1c5-ec5d-43cc-818a-44a3dd4a6499"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/cf4be1c5-ec5d-43cc-818a-44a3dd4a6499"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/652b9aef-0a31-464b-a711-05a4aa657c29"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/652b9aef-0a31-464b-a711-05a4aa657c29"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/50bc880f-231f-4c0a-a6b6-d5a6a7a4c6c7"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/50bc880f-231f-4c0a-a6b6-d5a6a7a4c6c7"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/e41e8919-5ad6-4880-abff-1e05cba621f8"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/e41e8919-5ad6-4880-abff-1e05cba621f8"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/87fad0c9-5aa8-44dd-bd9a-9f11c7d520bc"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/87fad0c9-5aa8-44dd-bd9a-9f11c7d520bc"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/a8c18a35-557e-48f6-afaa-fde8def3026e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/a8c18a35-557e-48f6-afaa-fde8def3026e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/8667dec8-05ca-4b1c-805c-bc99e717310d"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/8667dec8-05ca-4b1c-805c-bc99e717310d"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/7488dc6d-63f4-4113-a103-439a85e4e867"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/7488dc6d-63f4-4113-a103-439a85e4e867"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+          },
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
           }
         ],
         "source_urls": {
@@ -1083,27 +1451,419 @@
       "detected_booking_links": [
         {
           "platform": "eversports",
-          "url": "https://www.eversports.ch/org/activity/0943e2cb-e6bf-4abe-bf84-2f50dda6a346"
+          "url": "https://www.eversports.ch/org/activity/d62830e9-3e2e-443e-9bf0-50d01671fef3"
         },
         {
           "platform": "eversports",
-          "url": "https://www.eversports.ch/org/activity/0943e2cb-e6bf-4abe-bf84-2f50dda6a346"
+          "url": "https://www.eversports.ch/org/activity/d62830e9-3e2e-443e-9bf0-50d01671fef3"
         },
         {
           "platform": "eversports",
-          "url": "https://www.eversports.ch/org/activity/2320a161-e6ae-479e-8367-4c9f9fb75793"
+          "url": "https://www.eversports.ch/org/activity/fab3e0fb-fec9-4be9-b80c-13a160e3f81c"
         },
         {
           "platform": "eversports",
-          "url": "https://www.eversports.ch/org/activity/2320a161-e6ae-479e-8367-4c9f9fb75793"
+          "url": "https://www.eversports.ch/org/activity/fab3e0fb-fec9-4be9-b80c-13a160e3f81c"
         },
         {
           "platform": "eversports",
-          "url": "https://www.eversports.ch/e/workshop/bQnNex-"
+          "url": "https://www.eversports.ch/org/activity/467c0a2f-be72-4f36-9b41-1e68914ddb46"
         },
         {
           "platform": "eversports",
-          "url": "https://www.eversports.ch/e/workshop/bQnNex-"
+          "url": "https://www.eversports.ch/org/activity/467c0a2f-be72-4f36-9b41-1e68914ddb46"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/46aef87c-e7c6-4bba-8dcd-88b13adf7a80"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/46aef87c-e7c6-4bba-8dcd-88b13adf7a80"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/485ab90d-ce35-4c38-af7e-bdf6e52bff03"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/485ab90d-ce35-4c38-af7e-bdf6e52bff03"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/518edeec-9f69-4edb-b239-e608a4871eed"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/518edeec-9f69-4edb-b239-e608a4871eed"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/a946221e-e9b9-4017-bf96-20f0ff4f61ca"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/a946221e-e9b9-4017-bf96-20f0ff4f61ca"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/e8b81ea9-caf2-4787-88a5-facbd6367d16"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/e8b81ea9-caf2-4787-88a5-facbd6367d16"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/6a564a80-5591-4c5b-b5f6-e0084ac51a77"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/6a564a80-5591-4c5b-b5f6-e0084ac51a77"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/be535ff8-0579-4b3b-9fe5-79a6ac071830"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/bed52f71-2521-4416-833f-e5d2b90ab471"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/bed52f71-2521-4416-833f-e5d2b90ab471"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/95b287aa-abd2-466c-9fb5-503c3bc199ac"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/95b287aa-abd2-466c-9fb5-503c3bc199ac"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/dd97315b-15ae-4877-86e3-774db203c372"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/dd97315b-15ae-4877-86e3-774db203c372"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/8e8912c4-70a7-434d-aa28-594fb6abe32d"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/8e8912c4-70a7-434d-aa28-594fb6abe32d"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/1596b765-33f9-4041-b03c-002f4f544c41"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/1596b765-33f9-4041-b03c-002f4f544c41"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/2aab6a27-f0f1-4077-90d0-170acc137469"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/2aab6a27-f0f1-4077-90d0-170acc137469"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/34181379-5e4b-4dd2-a125-c67ee5f38786"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/34181379-5e4b-4dd2-a125-c67ee5f38786"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/802b9b39-f243-452c-adc2-d35ed8a1aafd"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/802b9b39-f243-452c-adc2-d35ed8a1aafd"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/bcbdfd54-565e-44fb-9f29-7f4a6ae56f92"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/bcbdfd54-565e-44fb-9f29-7f4a6ae56f92"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/cf4be1c5-ec5d-43cc-818a-44a3dd4a6499"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/cf4be1c5-ec5d-43cc-818a-44a3dd4a6499"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/652b9aef-0a31-464b-a711-05a4aa657c29"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/652b9aef-0a31-464b-a711-05a4aa657c29"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/50bc880f-231f-4c0a-a6b6-d5a6a7a4c6c7"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/50bc880f-231f-4c0a-a6b6-d5a6a7a4c6c7"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/e41e8919-5ad6-4880-abff-1e05cba621f8"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/e41e8919-5ad6-4880-abff-1e05cba621f8"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/87fad0c9-5aa8-44dd-bd9a-9f11c7d520bc"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/87fad0c9-5aa8-44dd-bd9a-9f11c7d520bc"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/0a95b6d3-964f-4ce8-8ecf-1196540920c6"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/a8c18a35-557e-48f6-afaa-fde8def3026e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/a8c18a35-557e-48f6-afaa-fde8def3026e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/8667dec8-05ca-4b1c-805c-bc99e717310d"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/8667dec8-05ca-4b1c-805c-bc99e717310d"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/7488dc6d-63f4-4113-a103-439a85e4e867"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/7488dc6d-63f4-4113-a103-439a85e4e867"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/00c79188-3ac1-480e-9f79-be15e782766e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
+        },
+        {
+          "platform": "eversports",
+          "url": "https://www.eversports.ch/org/activity/f252cd87-f8b1-43d8-baa9-4cf69742f69e"
         }
       ]
     },
@@ -1147,9 +1907,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:16:35.167293+00:00",
+      "last_scraped": "2026-12-04T06:57:12.240033+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:16:39.587472+00:00",
+        "last_scraped": "2026-12-04T06:57:16.210169+00:00",
         "last_price_check": "2026-03-26T21:57:38.367642+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -1161,7 +1921,7 @@
       "pricing": {
         "verified": false,
         "currency": "CHF",
-        "last_checked": "2026-11-30T18:16:39.587455+00:00"
+        "last_checked": "2026-12-04T06:57:16.210149+00:00"
       }
     }
   ]

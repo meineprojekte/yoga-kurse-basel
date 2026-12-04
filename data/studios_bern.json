@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T18:04:38.698470+00:00",
+  "last_updated": "2026-12-04T06:45:47.214102+00:00",
   "studios": [
     {
       "id": "yama-yoga-bern",
@@ -41,10 +41,10 @@
       "lng": 7.453,
       "active": true,
       "classes": [],
-      "scrape_status": "no_data",
-      "last_scraped": "2026-11-26T16:08:44.138806+00:00",
+      "scrape_status": "scraped",
+      "last_scraped": "2026-12-04T06:42:18.613676+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:00:55.988338+00:00",
+        "last_scraped": "2026-12-04T06:42:22.064125+00:00",
         "last_price_check": "2026-03-27T17:21:56.618561+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -61,7 +61,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yamabern.ch/plans-pricing",
-        "last_checked": "2026-11-30T18:00:55.988319+00:00"
+        "last_checked": "2026-12-04T06:42:22.064105+00:00"
       }
     },
     {
@@ -112,8 +112,8 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:01:05.769030+00:00",
-        "last_price_check": "2026-11-30T18:01:05.769030+00:00",
+        "last_scraped": "2026-12-04T06:42:30.804214+00:00",
+        "last_price_check": "2026-12-04T06:42:30.804214+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -129,7 +129,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-carmen.ch",
-        "last_checked": "2026-11-30T18:01:05.768898+00:00",
+        "last_checked": "2026-12-04T06:42:30.804076+00:00",
         "abo": 30.0
       }
     },
@@ -181,13 +181,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogaluna.ch/preise",
-        "last_checked": "2026-11-30T18:01:10.847904+00:00"
+        "last_checked": "2026-12-04T06:42:35.111735+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:01:06.710085+00:00",
+      "last_scraped": "2026-12-04T06:42:31.561284+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:01:10.847950+00:00",
-        "last_price_check": "2026-11-30T18:01:10.847950+00:00",
+        "last_scraped": "2026-12-04T06:42:35.111790+00:00",
+        "last_price_check": "2026-12-04T06:42:35.111790+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -249,9 +249,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:01:12.413479+00:00",
+      "last_scraped": "2026-12-04T06:42:35.732745+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:01:22.346373+00:00",
+        "last_scraped": "2026-12-04T06:42:43.315501+00:00",
         "last_price_check": "2026-03-27T17:22:01.777706+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -266,7 +266,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://svarupa.com/event/2026-05-10/handstand-workshop/",
-        "last_checked": "2026-11-30T18:01:22.346356+00:00"
+        "last_checked": "2026-12-04T06:42:43.315480+00:00"
       }
     },
     {
@@ -312,22 +312,23 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:01:26.408032+00:00",
-        "last_price_check": "2026-03-27T12:36:34.245157+00:00",
+        "last_scraped": "2026-12-04T06:42:47.181163+00:00",
+        "last_price_check": "2026-12-04T06:42:47.181163+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
           "website": "https://www.yogveda.ch/",
           "schedule": "https://www.yogveda.ch/stundenplan",
-          "pricing": "https://www.yogveda.ch/"
+          "pricing": "https://www.yogveda.ch"
         }
       },
       "pricing": {
         "single": 30,
         "currency": "CHF",
         "verified": true,
-        "source": "https://www.yogveda.ch/",
-        "last_checked": "2026-11-30T18:01:26.408015+00:00"
+        "source": "https://www.yogveda.ch",
+        "last_checked": "2026-12-04T06:42:47.181087+00:00",
+        "abo": 300.0
       }
     },
     {
@@ -371,13 +372,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.iyengar-yoga-bern.ch/angebot",
-        "last_checked": "2026-11-30T18:01:30.812832+00:00",
+        "last_checked": "2026-12-04T06:42:51.510834+00:00",
         "trial": 25.0,
         "single": 35.0
       },
       "_meta": {
-        "last_scraped": "2026-11-30T18:01:30.812885+00:00",
-        "last_price_check": "2026-11-30T18:01:30.812885+00:00",
+        "last_scraped": "2026-12-04T06:42:51.510903+00:00",
+        "last_price_check": "2026-12-04T06:42:51.510903+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -431,7 +432,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:02:18.222961+00:00",
+        "last_scraped": "2026-12-04T06:43:40.162297+00:00",
         "last_price_check": "2026-09-28T12:35:24.631906+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -446,7 +447,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-bern.ch",
-        "last_checked": "2026-11-30T18:02:18.222946+00:00",
+        "last_checked": "2026-12-04T06:43:40.162278+00:00",
         "single": 35.0
       }
     },
@@ -487,7 +488,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:02:22.509148+00:00",
+        "last_scraped": "2026-12-04T06:43:44.565491+00:00",
         "last_price_check": "2026-03-27T17:22:24.778019+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -505,7 +506,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.hotyogachristophherren.ch/angebot-yoga-infrarot",
-        "last_checked": "2026-11-30T18:02:22.509128+00:00"
+        "last_checked": "2026-12-04T06:43:44.565467+00:00"
       }
     },
     {
@@ -587,12 +588,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.hothausyoga.com/pricing",
-        "last_checked": "2026-11-30T18:02:26.941268+00:00"
+        "last_checked": "2026-12-04T06:43:48.595261+00:00"
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:02:26.941338+00:00",
-        "last_price_check": "2026-11-30T18:02:26.941338+00:00",
+        "last_scraped": "2026-12-04T06:43:48.595317+00:00",
+        "last_price_check": "2026-12-04T06:43:48.595317+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -638,7 +639,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:02:28.128513+00:00",
+      "last_scraped": "2026-12-04T06:43:49.672303+00:00",
       "detected_booking_links": [
         {
           "platform": "mindbody",
@@ -646,7 +647,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:02:40.435257+00:00",
+        "last_scraped": "2026-12-04T06:44:00.516948+00:00",
         "last_price_check": "2026-03-27T17:22:26.801766+00:00",
         "scrape_status": "scraped",
         "booking_links": [
@@ -666,7 +667,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogamarket.ch/workshop",
-        "last_checked": "2026-11-30T18:02:40.435239+00:00"
+        "last_checked": "2026-12-04T06:44:00.516927+00:00"
       }
     },
     {
@@ -765,7 +766,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:02:41.583302+00:00",
+      "last_scraped": "2026-12-04T06:44:01.451435+00:00",
       "detected_booking_links": [
         {
           "platform": "momoyoga",
@@ -1205,7 +1206,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:02:51.385796+00:00",
+        "last_scraped": "2026-12-04T06:44:10.594647+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -1655,7 +1656,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://hrdayam.ch",
-        "last_checked": "2026-11-30T18:02:51.385776+00:00",
+        "last_checked": "2026-12-04T06:44:10.594625+00:00",
         "notes": "Pay-what-you-can (non-profit)"
       }
     },
@@ -1697,18 +1698,10 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-30T18:02:59.083046+00:00",
+        "last_scraped": "2026-12-04T06:44:17.651411+00:00",
         "last_price_check": "2026-03-27T17:22:59.022599+00:00",
         "scrape_status": "scraped",
         "booking_links": [
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -1724,10 +1717,6 @@
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
           },
           {
             "platform": "eversports",
@@ -1761,18 +1750,10 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.eversports.ch/s/inside-outside-yoga-pilates-and-more",
-        "last_checked": "2026-11-30T18:02:59.083026+00:00"
+        "last_checked": "2026-12-04T06:44:17.651391+00:00"
       },
-      "last_scraped": "2026-11-30T18:02:52.661447+00:00",
+      "last_scraped": "2026-12-04T06:44:11.774281+00:00",
       "detected_booking_links": [
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -1788,10 +1769,6 @@
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
         },
         {
           "platform": "eversports",
@@ -1882,7 +1859,7 @@
       "classes": [],
       "scrape_status": "blocked",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:02.794711+00:00",
+        "last_scraped": "2026-12-04T06:44:20.953501+00:00",
         "last_price_check": null,
         "scrape_status": "blocked",
         "booking_links": [],
@@ -1900,7 +1877,7 @@
         "drop_in": 30,
         "verified": true,
         "source": "https://open-yoga.ch",
-        "last_checked": "2026-11-30T18:03:02.794694+00:00",
+        "last_checked": "2026-12-04T06:44:20.953482+00:00",
         "notes": "75min CHF 30. 11er-Abo 75min CHF 300. 6mo unlimited CHF 1150. Reduced rates for students/seniors."
       },
       "last_scraped": null
@@ -1944,7 +1921,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:09.085977+00:00",
+        "last_scraped": "2026-12-04T06:44:26.026594+00:00",
         "last_price_check": "2026-03-27T12:36:34.246791+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -1958,7 +1935,7 @@
         "currency": "CHF",
         "verified": false,
         "source": "https://origin8.ch",
-        "last_checked": "2026-11-30T18:03:09.085960+00:00",
+        "last_checked": "2026-12-04T06:44:26.026576+00:00",
         "notes": "Einstiegstraining CHF 90 (one-time). Online CHF 20/session. Currently on pause."
       },
       "last_scraped": "2026-04-07T01:13:15.000839+00:00"
@@ -2003,7 +1980,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:12.939618+00:00",
+        "last_scraped": "2026-12-04T06:44:29.693269+00:00",
         "last_price_check": null,
         "scrape_status": "no_data",
         "booking_links": [],
@@ -2057,7 +2034,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:18.564005+00:00",
+        "last_scraped": "2026-12-04T06:44:33.991777+00:00",
         "last_price_check": "2026-11-30T18:03:18.564005+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -2072,7 +2049,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.natha-yoga-schweiz.ch",
-        "last_checked": "2026-11-30T18:03:18.563937+00:00",
+        "last_checked": "2026-12-04T06:44:33.991755+00:00",
         "abo": 300.0
       }
     },
@@ -2116,12 +2093,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogabern.ch/de/kurse",
-        "last_checked": "2026-11-30T18:03:28.786385+00:00"
+        "last_checked": "2026-12-04T06:44:43.287429+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:03:19.688736+00:00",
+      "last_scraped": "2026-12-04T06:44:34.978309+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:28.786405+00:00",
+        "last_scraped": "2026-12-04T06:44:43.287450+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2172,12 +2149,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.vayamyoga.com/preise",
-        "last_checked": "2026-11-30T18:03:34.002657+00:00"
+        "last_checked": "2026-12-04T06:44:47.836292+00:00"
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:34.002708+00:00",
-        "last_price_check": "2026-11-30T18:03:34.002708+00:00",
+        "last_scraped": "2026-12-04T06:44:47.836354+00:00",
+        "last_price_check": "2026-12-04T06:44:47.836354+00:00",
         "scrape_status": "no_data",
         "booking_links": [
           {
@@ -2232,17 +2209,17 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:03:34.445056+00:00",
+      "last_scraped": "2026-12-04T06:44:48.367850+00:00",
       "pricing": {
         "single": null,
         "currency": "CHF",
         "verified": true,
         "source": "https://www.devi-yoga-health.ch/prices",
-        "last_checked": "2026-11-30T18:03:38.277656+00:00",
+        "last_checked": "2026-12-04T06:44:51.738588+00:00",
         "abo": 195.0
       },
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:38.277673+00:00",
+        "last_scraped": "2026-12-04T06:44:51.738608+00:00",
         "last_price_check": "2026-09-28T12:36:43.439210+00:00",
         "scrape_status": "scraped",
         "booking_links": [
@@ -2297,9 +2274,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:03:39.685982+00:00",
+      "last_scraped": "2026-12-04T06:44:53.067845+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:47.169694+00:00",
+        "last_scraped": "2026-12-04T06:45:00.844478+00:00",
         "last_price_check": "2026-03-27T17:23:26.529290+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2314,7 +2291,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.innerlightacademy.ch/preise",
-        "last_checked": "2026-11-30T18:03:47.169677+00:00"
+        "last_checked": "2026-12-04T06:45:00.844460+00:00"
       }
     },
     {
@@ -2359,14 +2336,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-and-more.ch",
-        "last_checked": "2026-11-30T18:03:51.828894+00:00",
+        "last_checked": "2026-12-04T06:45:04.698453+00:00",
         "card_10": 250.0,
         "abo": 300.0
       },
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:51.828957+00:00",
-        "last_price_check": "2026-11-30T18:03:51.828957+00:00",
+        "last_scraped": "2026-12-04T06:45:04.698536+00:00",
+        "last_price_check": "2026-12-04T06:45:04.698536+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
         "source_urls": {
@@ -2418,7 +2395,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-11-30T18:03:58.963518+00:00",
+        "last_scraped": "2026-12-04T06:45:11.578771+00:00",
         "last_price_check": "2026-03-27T17:23:28.091124+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2436,7 +2413,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://energieyoga.ch/b3b.html",
-        "last_checked": "2026-11-30T18:03:58.963500+00:00"
+        "last_checked": "2026-12-04T06:45:11.578750+00:00"
       },
       "last_scraped": "2026-11-26T16:14:52.136853+00:00"
     },
@@ -2489,22 +2466,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://soulspace-koeniz.ch/preise-abos",
-        "last_checked": "2026-11-30T18:04:04.624958+00:00"
+        "last_checked": "2026-12-04T06:45:16.267553+00:00"
       },
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-30T18:04:04.624974+00:00",
+        "last_scraped": "2026-12-04T06:45:16.267574+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -2520,10 +2489,6 @@
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
           },
           {
             "platform": "eversports",
@@ -2551,16 +2516,8 @@
           "schedule": "https://www.eversports.ch/s/soulspace-koeniz"
         }
       },
-      "last_scraped": "2026-11-30T18:04:00.160958+00:00",
+      "last_scraped": "2026-12-04T06:45:12.500039+00:00",
       "detected_booking_links": [
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -2576,10 +2533,6 @@
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
         },
         {
           "platform": "eversports",
@@ -2647,9 +2600,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:04:06.213537+00:00",
+      "last_scraped": "2026-12-04T06:45:16.596927+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:04:17.568617+00:00",
+        "last_scraped": "2026-12-04T06:45:26.589486+00:00",
         "last_price_check": "2026-03-27T12:59:43.521691+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -2666,7 +2619,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-room.ch/preise",
-        "last_checked": "2026-11-30T18:04:17.568595+00:00"
+        "last_checked": "2026-12-04T06:45:26.589464+00:00"
       }
     },
     {
@@ -2714,18 +2667,10 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-30T18:04:22.713190+00:00",
+        "last_scraped": "2026-12-04T06:45:30.874279+00:00",
         "last_price_check": "2026-03-27T12:59:52.118692+00:00",
         "scrape_status": "scraped",
         "booking_links": [
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-          },
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -2741,10 +2686,6 @@
           {
             "platform": "eversports",
             "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-          },
-          {
-            "platform": "eversports",
-            "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
           },
           {
             "platform": "eversports",
@@ -2780,18 +2721,10 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogabude.ch/abo-preise",
-        "last_checked": "2026-11-30T18:04:22.713171+00:00"
+        "last_checked": "2026-12-04T06:45:30.874259+00:00"
       },
-      "last_scraped": "2026-11-30T18:04:18.821545+00:00",
+      "last_scraped": "2026-12-04T06:45:27.156856+00:00",
       "detected_booking_links": [
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate"
-        },
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/partner-werden/?utm_source=Referrals&utm_medium=marketplace-for-studios&utm_campaign=mp-b2b-landingpage"
@@ -2807,10 +2740,6 @@
         {
           "platform": "eversports",
           "url": "https://www.eversportsmanager.com/de/uber-uns/#jobs"
-        },
-        {
-          "platform": "eversports",
-          "url": "https://www.eversportsmanager.com/de-CH/eversports-corporate/"
         },
         {
           "platform": "eversports",
@@ -2875,9 +2804,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:04:24.259081+00:00",
+      "last_scraped": "2026-12-04T06:45:32.441198+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:04:38.698441+00:00",
+        "last_scraped": "2026-12-04T06:45:47.214071+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],

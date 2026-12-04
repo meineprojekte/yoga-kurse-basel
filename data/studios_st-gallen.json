@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T18:21:52.150741+00:00",
+  "last_updated": "2026-12-04T07:02:18.153879+00:00",
   "studios": [
     {
       "id": "yoga-in-der-altstadt-st-gallen",
@@ -41,8 +41,8 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-30T18:20:37.380241+00:00",
-        "last_price_check": "2026-11-30T18:20:37.380241+00:00",
+        "last_scraped": "2026-12-04T07:01:07.906064+00:00",
+        "last_price_check": "2026-12-04T07:01:07.906064+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -55,11 +55,11 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-in-der-altstadt.ch",
-        "last_checked": "2026-11-30T18:20:37.380175+00:00",
+        "last_checked": "2026-12-04T07:01:07.905975+00:00",
         "abo": 50.0
       },
       "sportsnow_slug": "yoga-in-der-altstadt-gmbh",
-      "last_scraped": "2026-11-30T18:20:31.609562+00:00"
+      "last_scraped": "2026-12-04T07:01:03.013055+00:00"
     },
     {
       "id": "studio-8-st-gallen",
@@ -101,9 +101,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:20:38.153152+00:00",
+      "last_scraped": "2026-12-04T07:01:08.741813+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:20:41.674081+00:00",
+        "last_scraped": "2026-12-04T07:01:11.978809+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -118,7 +118,7 @@
         "annual": 960,
         "verified": true,
         "source": "https://studio-8.ch",
-        "last_checked": "2026-11-30T18:20:41.674064+00:00",
+        "last_checked": "2026-12-04T07:01:11.978788+00:00",
         "notes": "60min CHF 22, 75min CHF 25. Trimester CHF 335. Annual CHF 960. Trial free."
       }
     },
@@ -163,7 +163,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:20:43.278082+00:00",
+      "last_scraped": "2026-12-04T07:01:13.648254+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -179,7 +179,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:20:55.714705+00:00",
+        "last_scraped": "2026-12-04T07:01:25.850048+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -208,7 +208,7 @@
         "drop_in": 28,
         "verified": true,
         "source": "https://bubbleyoga.ch",
-        "last_checked": "2026-11-30T18:20:55.714687+00:00",
+        "last_checked": "2026-12-04T07:01:25.850023+00:00",
         "notes": "Welcome 2-for-1 CHF 35. Intro 1mo unlimited CHF 85."
       }
     },
@@ -253,7 +253,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:20:56.531768+00:00",
+      "last_scraped": "2026-12-04T07:01:26.559873+00:00",
       "detected_booking_links": [
         {
           "platform": "momoyoga",
@@ -477,7 +477,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:21:07.424856+00:00",
+        "last_scraped": "2026-12-04T07:01:36.858011+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -716,7 +716,7 @@
         "drop_in": 35,
         "verified": true,
         "source": "https://rach-yoga.com",
-        "last_checked": "2026-11-30T18:21:07.424840+00:00",
+        "last_checked": "2026-12-04T07:01:36.857987+00:00",
         "notes": "5er group CHF 130. Online single CHF 17. Private CHF 120."
       }
     },
@@ -761,12 +761,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.lineupyoga.ch/yoga-preise-abos",
-        "last_checked": "2026-11-30T18:21:15.429491+00:00"
+        "last_checked": "2026-12-04T07:01:42.648288+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:21:08.515829+00:00",
+      "last_scraped": "2026-12-04T07:01:37.594669+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:21:15.429506+00:00",
+        "last_scraped": "2026-12-04T07:01:42.648310+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -813,10 +813,10 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://123yoga.ch/courses/",
-        "last_checked": "2026-11-30T18:21:24.139952+00:00"
+        "last_checked": "2026-12-04T07:01:51.635415+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:21:16.811753+00:00",
+      "last_scraped": "2026-12-04T07:01:44.162329+00:00",
       "detected_booking_links": [
         {
           "platform": "fitogram",
@@ -824,7 +824,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-11-30T18:21:24.139970+00:00",
+        "last_scraped": "2026-12-04T07:01:51.635437+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -877,8 +877,8 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-11-30T18:21:31.427962+00:00",
-        "last_price_check": "2026-11-30T18:21:31.427962+00:00",
+        "last_scraped": "2026-12-04T07:01:58.040070+00:00",
+        "last_price_check": "2026-12-04T07:01:58.040070+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -893,10 +893,10 @@
         "drop_in": 30,
         "verified": true,
         "source": "https://www.poweryogastgallen.com",
-        "last_checked": "2026-11-30T18:21:31.427901+00:00",
+        "last_checked": "2026-12-04T07:01:58.039997+00:00",
         "monthly": 350.0
       },
-      "last_scraped": "2026-11-30T18:21:24.648969+00:00"
+      "last_scraped": "2026-12-04T07:01:52.173230+00:00"
     },
     {
       "id": "yogaloft-rapperswil-jona",
@@ -942,12 +942,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogaloft.ch/angebot2.php",
-        "last_checked": "2026-11-30T18:21:41.057545+00:00"
+        "last_checked": "2026-12-04T07:02:06.831644+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:21:32.350030+00:00",
+      "last_scraped": "2026-12-04T07:01:58.867933+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:21:41.057560+00:00",
+        "last_scraped": "2026-12-04T07:02:06.831664+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -999,13 +999,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://hotyoga4u.ch",
-        "last_checked": "2026-11-30T18:21:52.150676+00:00"
+        "last_checked": "2026-12-04T07:02:18.153802+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-11-30T18:21:42.106161+00:00",
+      "last_scraped": "2026-12-04T07:02:08.200525+00:00",
       "_meta": {
-        "last_scraped": "2026-11-30T18:21:52.150734+00:00",
-        "last_price_check": "2026-11-30T18:21:52.150734+00:00",
+        "last_scraped": "2026-12-04T07:02:18.153870+00:00",
+        "last_price_check": "2026-12-04T07:02:18.153870+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
