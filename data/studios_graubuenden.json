@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:53:39.422934+00:00",
+  "last_updated": "2026-12-07T18:18:13.367532+00:00",
   "studios": [
     {
       "id": "yoga-loft-chur",
@@ -41,7 +41,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:52:11.403762+00:00",
+      "last_scraped": "2026-12-07T18:16:42.852955+00:00",
       "detected_booking_links": [
         {
           "platform": "mindbody",
@@ -52,12 +52,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogaloftchur.ch/preise",
-        "last_checked": "2026-12-04T06:52:15.426886+00:00",
+        "last_checked": "2026-12-07T18:16:47.840361+00:00",
         "single": 35.0
       },
       "_meta": {
-        "last_scraped": "2026-12-04T06:52:15.426970+00:00",
-        "last_price_check": "2026-12-04T06:52:15.426970+00:00",
+        "last_scraped": "2026-12-07T18:16:47.840418+00:00",
+        "last_price_check": "2026-12-07T18:16:47.840418+00:00",
         "scrape_status": "scraped",
         "booking_links": [
           {
@@ -114,12 +114,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogapyramide.ch/preise",
-        "last_checked": "2026-12-04T06:52:30.772157+00:00"
+        "last_checked": "2026-12-07T18:17:02.398404+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:52:16.424645+00:00",
+      "last_scraped": "2026-12-07T18:16:49.493608+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:52:30.772179+00:00",
+        "last_scraped": "2026-12-07T18:17:02.398419+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -174,12 +174,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://belude.ch/programm.html",
-        "last_checked": "2026-12-04T06:52:40.314472+00:00"
+        "last_checked": "2026-12-07T18:17:11.880327+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:52:31.439212+00:00",
+      "last_scraped": "2026-12-07T18:17:03.195951+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:52:40.314492+00:00",
+        "last_scraped": "2026-12-07T18:17:11.880346+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -226,7 +226,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-12-04T06:52:58.808610+00:00",
+        "last_scraped": "2026-12-07T18:17:32.432624+00:00",
         "last_price_check": null,
         "scrape_status": "no_data",
         "booking_links": [
@@ -620,7 +620,7 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-12-04T06:53:09.021033+00:00",
+        "last_scraped": "2026-12-07T18:17:41.663944+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -666,7 +666,7 @@
           "schedule": "https://www.eversports.ch/s/yogaplaza-davos"
         }
       },
-      "last_scraped": "2026-12-04T06:52:59.207751+00:00",
+      "last_scraped": "2026-12-07T18:17:32.968020+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -745,10 +745,10 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:53:10.967173+00:00",
+      "last_scraped": "2026-12-07T18:17:43.678875+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:53:29.195106+00:00",
-        "last_price_check": "2026-12-04T06:53:29.195106+00:00",
+        "last_scraped": "2026-12-07T18:18:00.971117+00:00",
+        "last_price_check": "2026-12-07T18:18:00.971117+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -762,7 +762,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogaloftengadin.ch/prices",
-        "last_checked": "2026-12-04T06:53:29.195041+00:00",
+        "last_checked": "2026-12-07T18:18:00.971059+00:00",
         "monthly": 44.0
       }
     },
@@ -807,12 +807,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://acroyoga.group/",
-        "last_checked": "2026-12-04T06:53:39.422905+00:00"
+        "last_checked": "2026-12-07T18:18:13.367508+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:53:30.185938+00:00",
+      "last_scraped": "2026-12-07T18:18:02.167920+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:53:39.422925+00:00",
+        "last_scraped": "2026-12-07T18:18:13.367525+00:00",
         "last_price_check": "2026-03-26T21:37:22.955099+00:00",
         "scrape_status": "scraped",
         "booking_links": [],

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:35:34.333721+00:00",
+  "last_updated": "2026-12-07T17:58:32.167044+00:00",
   "studios": [
     {
       "id": "aloha-yoga-aarau",
@@ -50,11 +50,11 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.alohayoga.ch/preise",
-        "last_checked": "2026-12-04T06:33:07.038538+00:00"
+        "last_checked": "2026-12-07T17:55:57.001983+00:00"
       },
       "_meta": {
-        "last_scraped": "2026-12-04T06:33:07.038599+00:00",
-        "last_price_check": "2026-12-04T06:33:07.038599+00:00",
+        "last_scraped": "2026-12-07T17:55:57.002043+00:00",
+        "last_price_check": "2026-12-07T17:55:57.002043+00:00",
         "scrape_status": "scraped",
         "booking_links": [
           {
@@ -100,7 +100,7 @@
           "pricing": "https://www.alohayoga.ch/preise"
         }
       },
-      "last_scraped": "2026-12-04T06:33:01.624532+00:00",
+      "last_scraped": "2026-12-07T17:55:50.037993+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -175,7 +175,7 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-12-04T06:33:29.412810+00:00",
+        "last_scraped": "2026-12-07T17:56:20.861944+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -221,7 +221,7 @@
           "schedule": "https://www.eversports.ch/s/co-yoga-space"
         }
       },
-      "last_scraped": "2026-12-04T06:33:08.138076+00:00",
+      "last_scraped": "2026-12-07T17:55:58.419029+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -297,7 +297,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:33:29.817532+00:00",
+      "last_scraped": "2026-12-07T17:56:23.662590+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -305,10 +305,14 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-12-04T06:33:32.822846+00:00",
-        "last_price_check": "2026-12-04T06:33:32.822846+00:00",
+        "last_scraped": "2026-12-07T17:56:28.128275+00:00",
+        "last_price_check": "2026-12-07T17:56:28.128275+00:00",
         "scrape_status": "scraped",
         "booking_links": [
+          {
+            "platform": "eversports",
+            "url": "https://www.eversports.ch/s/my-yoga-garden"
+          },
           {
             "platform": "eversports",
             "url": "https://www.eversports.ch/s/my-yoga-garden"
@@ -322,11 +326,11 @@
       "pricing": {
         "single": 38.0,
         "card_10": 330.0,
-        "monthly": null,
+        "monthly": 41.0,
         "currency": "CHF",
         "verified": true,
         "source": "https://www.my-yoga-garden.ch/preise",
-        "last_checked": "2026-12-04T06:33:32.822779+00:00",
+        "last_checked": "2026-12-07T17:56:28.128223+00:00",
         "trial": 30.0,
         "abo": 170.0
       }
@@ -366,9 +370,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:33:34.039326+00:00",
+      "last_scraped": "2026-12-07T17:56:29.963032+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:33:45.809822+00:00",
+        "last_scraped": "2026-12-07T17:56:42.522776+00:00",
         "last_price_check": "2026-03-27T17:17:38.371472+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -383,7 +387,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogaiyengar.ch/stundenplan",
-        "last_checked": "2026-12-04T06:33:45.809801+00:00"
+        "last_checked": "2026-12-07T17:56:42.522759+00:00"
       }
     },
     {
@@ -431,13 +435,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://raum-fuer-yoga.ch/preise",
-        "last_checked": "2026-12-04T06:34:23.383025+00:00"
+        "last_checked": "2026-12-07T17:57:23.152761+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:33:50.438872+00:00",
+      "last_scraped": "2026-12-07T17:56:49.456328+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:34:23.383081+00:00",
-        "last_price_check": "2026-12-04T06:34:23.383081+00:00",
+        "last_scraped": "2026-12-07T17:57:23.152811+00:00",
+        "last_price_check": "2026-12-07T17:57:23.152811+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -484,9 +488,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:34:26.097684+00:00",
+      "last_scraped": "2026-12-07T17:57:24.241490+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:34:38.784904+00:00",
+        "last_scraped": "2026-12-07T17:57:33.579096+00:00",
         "last_price_check": "2026-03-27T12:36:34.244055+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -501,7 +505,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://mahameru.ch/book-now/",
-        "last_checked": "2026-12-04T06:34:38.784880+00:00"
+        "last_checked": "2026-12-07T17:57:33.579077+00:00"
       }
     },
     {
@@ -544,13 +548,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://manta-yoga-pilates.ch",
-        "last_checked": "2026-12-04T06:35:10.983690+00:00"
+        "last_checked": "2026-12-07T17:58:07.369714+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:34:41.025931+00:00",
+      "last_scraped": "2026-12-07T17:57:39.291206+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:35:10.983769+00:00",
-        "last_price_check": "2026-12-04T06:35:10.983769+00:00",
+        "last_scraped": "2026-12-07T17:58:07.369784+00:00",
+        "last_price_check": "2026-12-07T17:58:07.369784+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -596,10 +600,10 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:35:12.283004+00:00",
+      "last_scraped": "2026-12-07T17:58:08.864999+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:35:16.279924+00:00",
-        "last_price_check": "2026-12-04T06:35:16.279924+00:00",
+        "last_scraped": "2026-12-07T17:58:13.658516+00:00",
+        "last_price_check": "2026-12-07T17:58:13.658516+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -612,7 +616,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogabaden.ch/preise",
-        "last_checked": "2026-12-04T06:35:16.279851+00:00",
+        "last_checked": "2026-12-07T17:58:13.658452+00:00",
         "abo": 240.0,
         "trial": 30.0
       }
@@ -660,7 +664,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-12-04T06:35:20.668087+00:00",
+        "last_scraped": "2026-12-07T17:58:17.610915+00:00",
         "last_price_check": "2026-03-27T12:39:53.205860+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -676,7 +680,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.namaste-yoga-baden.ch/unsere-yoga-kurse/namaste-yoga-baden-preise-und-agbs/",
-        "last_checked": "2026-12-04T06:35:20.668068+00:00"
+        "last_checked": "2026-12-07T17:58:17.610896+00:00"
       }
     },
     {
@@ -727,14 +731,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://hieryoga.ch/preise",
-        "last_checked": "2026-12-04T06:35:28.676214+00:00",
+        "last_checked": "2026-12-07T17:58:26.386147+00:00",
         "abo": 290.0
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:35:21.951713+00:00",
+      "last_scraped": "2026-12-07T17:58:19.233156+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:35:28.676282+00:00",
-        "last_price_check": "2026-12-04T06:35:28.676282+00:00",
+        "last_scraped": "2026-12-07T17:58:26.386216+00:00",
+        "last_price_check": "2026-12-07T17:58:26.386216+00:00",
         "scrape_status": "scraped",
         "booking_links": [
           {
@@ -844,9 +848,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-04T06:35:29.502726+00:00",
+      "last_scraped": "2026-12-07T17:58:26.971953+00:00",
       "_meta": {
-        "last_scraped": "2026-12-04T06:35:34.333712+00:00",
+        "last_scraped": "2026-12-07T17:58:32.167036+00:00",
         "last_price_check": "2026-03-27T12:40:11.199647+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -863,7 +867,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.jetzt.yoga/yogakurs-baden",
-        "last_checked": "2026-12-04T06:35:34.333692+00:00"
+        "last_checked": "2026-12-07T17:58:32.167021+00:00"
       }
     }
   ]
