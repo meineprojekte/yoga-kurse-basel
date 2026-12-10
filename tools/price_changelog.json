@@ -1312,5 +1312,32 @@
     "old_value": 159.0,
     "new_value": 20.0,
     "source": "https://www.planetyoga.ch/preise"
+  },
+  {
+    "timestamp": "2026-12-10T21:40:10.964868+00:00",
+    "studio_id": "anjali",
+    "canton": "basel",
+    "field": "pricing.monthly",
+    "old_value": 69.0,
+    "new_value": 50.0,
+    "source": "https://www.anjali.ch/en"
+  },
+  {
+    "timestamp": "2026-12-10T22:19:27.320778+00:00",
+    "studio_id": "yoga8-einsiedeln",
+    "canton": "schwyz",
+    "field": "pricing.trial",
+    "old_value": 30.0,
+    "new_value": 20.0,
+    "source": "https://www.yoga8.ch"
+  },
+  {
+    "timestamp": "2026-12-10T22:32:26.760669+00:00",
+    "studio_id": "yogaholics-united",
+    "canton": "zurich",
+    "field": "pricing.monthly",
+    "old_value": 165.0,
+    "new_value": 9.38,
+    "source": "https://yogaholicsunited.ch/preise"
   }
 ]

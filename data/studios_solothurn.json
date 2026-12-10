@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T18:26:12.138175+00:00",
+  "last_updated": "2026-12-10T22:20:31.954632+00:00",
   "studios": [
     {
       "id": "studio-30-solothurn",
@@ -41,9 +41,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:24:59.046098+00:00",
+      "last_scraped": "2026-12-10T22:19:27.497687+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:25:03.887598+00:00",
+        "last_scraped": "2026-12-10T22:19:31.268326+00:00",
         "last_price_check": "2026-03-26T22:00:56.036248+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -54,7 +54,7 @@
       "pricing": {
         "verified": false,
         "currency": "CHF",
-        "last_checked": "2026-12-07T18:25:03.887581+00:00"
+        "last_checked": "2026-12-10T22:19:31.268317+00:00"
       }
     },
     {
@@ -96,7 +96,7 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:25:04.225538+00:00",
+      "last_scraped": "2026-12-10T22:19:31.388324+00:00",
       "pricing": {
         "single": 20,
         "card_10": 270.0,
@@ -104,12 +104,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.sunshine-yoga.ch/preise",
-        "last_checked": "2026-12-07T18:25:10.114809+00:00",
+        "last_checked": "2026-12-10T22:19:36.198967+00:00",
         "abo": 145.0
       },
       "_meta": {
-        "last_scraped": "2026-12-07T18:25:10.114869+00:00",
-        "last_price_check": "2026-12-07T18:25:10.114869+00:00",
+        "last_scraped": "2026-12-10T22:19:36.199006+00:00",
+        "last_price_check": "2026-12-10T22:19:36.199006+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -159,14 +159,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.diamond-yoga.ch",
-        "last_checked": "2026-12-07T18:25:16.882730+00:00",
+        "last_checked": "2026-12-10T22:19:40.512227+00:00",
         "abo": 23.0
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:25:10.661894+00:00",
+      "last_scraped": "2026-12-10T22:19:36.496820+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:25:16.882797+00:00",
-        "last_price_check": "2026-12-07T18:25:16.882797+00:00",
+        "last_scraped": "2026-12-10T22:19:40.512270+00:00",
+        "last_price_check": "2026-12-10T22:19:40.512270+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -210,9 +210,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:25:17.130083+00:00",
+      "last_scraped": "2026-12-10T22:19:40.646778+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:25:22.227670+00:00",
+        "last_scraped": "2026-12-10T22:19:44.746365+00:00",
         "last_price_check": "2026-03-26T22:00:58.593827+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -223,7 +223,7 @@
       "pricing": {
         "verified": false,
         "currency": "CHF",
-        "last_checked": "2026-12-07T18:25:22.227652+00:00"
+        "last_checked": "2026-12-10T22:19:44.746356+00:00"
       }
     },
     {
@@ -270,12 +270,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.om-yogaroom.ch/",
-        "last_checked": "2026-12-07T18:25:32.310117+00:00"
+        "last_checked": "2026-12-10T22:19:52.378889+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:25:23.056208+00:00",
+      "last_scraped": "2026-12-10T22:19:45.401968+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:25:32.310134+00:00",
+        "last_scraped": "2026-12-10T22:19:52.378902+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -322,9 +322,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:25:33.787494+00:00",
+      "last_scraped": "2026-12-10T22:19:53.405191+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:25:49.237548+00:00",
+        "last_scraped": "2026-12-10T22:20:03.266880+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -340,7 +340,7 @@
         "drop_in": 25,
         "verified": true,
         "source": "https://yogagarten.ch",
-        "last_checked": "2026-12-07T18:25:49.237530+00:00"
+        "last_checked": "2026-12-10T22:20:03.266863+00:00"
       }
     },
     {
@@ -393,12 +393,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://downtownyoga.ch/kurse-preise/",
-        "last_checked": "2026-12-07T18:26:05.553312+00:00"
+        "last_checked": "2026-12-10T22:20:26.745984+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:25:51.089180+00:00",
+      "last_scraped": "2026-12-10T22:20:05.957121+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:26:05.553337+00:00",
+        "last_scraped": "2026-12-10T22:20:26.745996+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -442,8 +442,8 @@
       "classes": [],
       "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-12-07T18:26:12.138168+00:00",
-        "last_price_check": "2026-12-07T18:26:12.138168+00:00",
+        "last_scraped": "2026-12-10T22:20:31.954627+00:00",
+        "last_price_check": "2026-12-10T22:20:31.954627+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -458,9 +458,9 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.pilateszentrale.ch/preise",
-        "last_checked": "2026-12-07T18:26:12.138118+00:00"
+        "last_checked": "2026-12-10T22:20:31.954587+00:00"
       },
-      "last_scraped": "2026-12-07T18:26:06.158330+00:00",
+      "last_scraped": "2026-12-10T22:20:27.238495+00:00",
       "sportsnow_slug": "aerialicious"
     }
   ]

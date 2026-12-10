@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T18:16:16.725745+00:00",
+  "last_updated": "2026-12-10T21:57:59.209490+00:00",
   "studios": [
     {
       "id": "yoga7-geneve",
@@ -49,7 +49,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-12-07T18:11:20.751158+00:00",
+        "last_scraped": "2026-12-10T21:54:09.766562+00:00",
         "last_price_check": "2026-03-27T17:24:02.467209+00:00",
         "scrape_status": "no_data",
         "booking_links": [],
@@ -68,7 +68,7 @@
         "drop_in": 35,
         "verified": true,
         "source": "https://yoga7.com",
-        "last_checked": "2026-12-07T18:11:20.751141+00:00",
+        "last_checked": "2026-12-10T21:54:09.766542+00:00",
         "notes": "Online single CHF 20. 5-pack CHF 175. Reduced 10-pack CHF 320."
       },
       "last_scraped": "2026-04-07T01:13:15.000839+00:00"
@@ -158,10 +158,10 @@
       "lng": 6.148,
       "active": true,
       "classes": [],
-      "scrape_status": "scraped",
+      "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-12-07T18:11:47.382459+00:00",
-        "last_price_check": "2026-12-07T18:11:47.382459+00:00",
+        "last_scraped": "2026-12-10T21:54:31.746803+00:00",
+        "last_price_check": "2026-12-10T21:54:31.746803+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -176,7 +176,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogaflame.ch/prices",
-        "last_checked": "2026-12-07T18:11:47.382404+00:00",
+        "last_checked": "2026-12-10T21:54:31.746755+00:00",
         "monthly": 200.0
       },
       "last_scraped": "2026-12-07T18:11:24.126053+00:00"
@@ -225,10 +225,10 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.lab.yoga/cours",
-        "last_checked": "2026-12-07T18:11:52.697915+00:00"
+        "last_checked": "2026-12-10T21:54:35.424692+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:11:48.040039+00:00",
+      "last_scraped": "2026-12-10T21:54:31.834371+00:00",
       "detected_booking_links": [
         {
           "platform": "eversports",
@@ -236,7 +236,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-12-07T18:11:52.697931+00:00",
+        "last_scraped": "2026-12-10T21:54:35.424708+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -295,10 +295,10 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:11:57.326289+00:00",
+      "last_scraped": "2026-12-10T21:54:37.392718+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:12:06.804148+00:00",
-        "last_price_check": "2026-12-07T18:12:06.804148+00:00",
+        "last_scraped": "2026-12-10T21:54:44.659771+00:00",
+        "last_price_check": "2026-12-10T21:54:44.659771+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -314,7 +314,7 @@
         "drop_in": 40,
         "verified": true,
         "source": "https://www.fancy.yoga",
-        "last_checked": "2026-12-07T18:12:06.804089+00:00",
+        "last_checked": "2026-12-10T21:54:44.659714+00:00",
         "card_10": null
       }
     },
@@ -362,13 +362,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.thesakurayoga.com/prix",
-        "last_checked": "2026-12-07T18:12:11.738468+00:00"
+        "last_checked": "2026-12-10T21:54:48.134077+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:12:07.340767+00:00",
+      "last_scraped": "2026-12-10T21:54:44.841013+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:12:11.738516+00:00",
-        "last_price_check": "2026-12-07T18:12:11.738516+00:00",
+        "last_scraped": "2026-12-10T21:54:48.134122+00:00",
+        "last_price_check": "2026-12-10T21:54:48.134122+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -430,10 +430,10 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:12:14.096641+00:00",
+      "last_scraped": "2026-12-10T21:54:50.230155+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:12:34.373770+00:00",
-        "last_price_check": "2026-12-07T18:12:34.373770+00:00",
+        "last_scraped": "2026-12-10T21:55:08.368823+00:00",
+        "last_price_check": "2026-12-10T21:55:08.368823+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -447,7 +447,7 @@
         "trial": 45,
         "verified": true,
         "source": "https://colife.ch/prices",
-        "last_checked": "2026-12-07T18:12:34.373715+00:00",
+        "last_checked": "2026-12-10T21:55:08.368776+00:00",
         "notes": "3 trial classes CHF 45. A la carte, ~CHF 25-27/class in bulk. 35+ classes/week.",
         "abo": 45.0,
         "monthly": null
@@ -511,13 +511,13 @@
         "drop_in": 35,
         "verified": true,
         "source": "https://solstudio.ch",
-        "last_checked": "2026-12-07T18:12:53.859016+00:00",
+        "last_checked": "2026-12-10T21:55:13.651474+00:00",
         "notes": "5-pack CHF 165, 10-pack CHF 310, 15-pack CHF 445, 20-pack CHF 540."
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:12:38.450105+00:00",
+      "last_scraped": "2026-12-10T21:55:08.845124+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:12:53.859032+00:00",
+        "last_scraped": "2026-12-10T21:55:13.651489+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -573,13 +573,13 @@
         "drop_in": 38,
         "verified": true,
         "source": "https://swisspilatesandyoga.com",
-        "last_checked": "2026-12-07T18:13:16.849175+00:00",
+        "last_checked": "2026-12-10T21:55:33.373409+00:00",
         "notes": "Monthly 1x/wk CHF 140 (annual). Unlimited CHF 299/mo. 12-pass CHF 360."
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:12:56.443676+00:00",
+      "last_scraped": "2026-12-10T21:55:15.707524+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:13:16.849202+00:00",
+        "last_scraped": "2026-12-10T21:55:33.373429+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -659,12 +659,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.aktayoga.ch/fr/subscriptions/",
-        "last_checked": "2026-12-07T18:13:29.649488+00:00"
+        "last_checked": "2026-12-10T21:55:42.740037+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:13:17.913411+00:00",
+      "last_scraped": "2026-12-10T21:55:34.068151+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:13:29.649504+00:00",
+        "last_scraped": "2026-12-10T21:55:42.740051+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -717,12 +717,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yoga-shambala.ch/horaires-tarifs.html",
-        "last_checked": "2026-12-07T18:13:46.859459+00:00"
+        "last_checked": "2026-12-10T21:55:56.676801+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:13:33.104749+00:00",
+      "last_scraped": "2026-12-10T21:55:45.661946+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:13:46.859477+00:00",
+        "last_scraped": "2026-12-10T21:55:56.676815+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -771,9 +771,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:13:47.851841+00:00",
+      "last_scraped": "2026-12-10T21:55:57.320337+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:14:02.775860+00:00",
+        "last_scraped": "2026-12-10T21:56:09.280041+00:00",
         "last_price_check": "2026-03-26T22:18:59.238457+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -788,7 +788,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://deva-yoga.ch/tarifs/",
-        "last_checked": "2026-12-07T18:14:02.775839+00:00"
+        "last_checked": "2026-12-10T21:56:09.280026+00:00"
       }
     },
     {
@@ -836,7 +836,7 @@
       "scrape_status": "blocked",
       "last_scraped": null,
       "_meta": {
-        "last_scraped": "2026-12-07T18:14:17.698598+00:00",
+        "last_scraped": "2026-12-10T21:56:15.085958+00:00",
         "last_price_check": null,
         "scrape_status": "blocked",
         "booking_links": [],
@@ -850,7 +850,7 @@
         "single": 100,
         "verified": true,
         "source": "https://yoga-nest.com",
-        "last_checked": "2026-12-07T18:14:17.698583+00:00",
+        "last_checked": "2026-12-10T21:56:15.085944+00:00",
         "notes": "Private 75min CHF 100. Semi-private 2p CHF 60/each. Sound healing CHF 115. 6-pack sound CHF 575."
       }
     },
@@ -896,9 +896,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:14:18.374014+00:00",
+      "last_scraped": "2026-12-10T21:56:15.334070+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:14:23.584489+00:00",
+        "last_scraped": "2026-12-10T21:56:18.418740+00:00",
         "last_price_check": "2026-03-27T17:26:00.801921+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -914,7 +914,7 @@
         "annual": 1190,
         "verified": true,
         "source": "https://yoginimage.ch",
-        "last_checked": "2026-12-07T18:14:23.584472+00:00",
+        "last_checked": "2026-12-10T21:56:18.418726+00:00",
         "notes": "Trial 60/75min CHF 20, 120min CHF 30. Annual 1-2x/wk CHF 1190. Reduced CHF 1015. Senior CHF 884."
       }
     },
@@ -958,9 +958,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:14:23.971016+00:00",
+      "last_scraped": "2026-12-10T21:56:18.539699+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:14:28.569833+00:00",
+        "last_scraped": "2026-12-10T21:56:21.763123+00:00",
         "last_price_check": "2026-03-27T17:26:15.016803+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -977,7 +977,7 @@
         "drop_in": null,
         "verified": true,
         "source": "https://kastudio.ch",
-        "last_checked": "2026-12-07T18:14:28.569816+00:00",
+        "last_checked": "2026-12-10T21:56:21.763109+00:00",
         "notes": "Discovery pass CHF 450/mo one-time. Annual prepaid CHF 5400/yr (CHF 450/mo). Monthly CHF 490/mo."
       }
     },
@@ -1023,17 +1023,17 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:14:32.768119+00:00",
+      "last_scraped": "2026-12-10T21:56:25.149868+00:00",
       "pricing": {
         "single": 25,
         "currency": "CHF",
         "verified": true,
         "source": "https://aryoga.ch",
-        "last_checked": "2026-12-07T18:15:17.095102+00:00",
+        "last_checked": "2026-12-10T21:57:04.844735+00:00",
         "monthly": null
       },
       "_meta": {
-        "last_scraped": "2026-12-07T18:15:17.095120+00:00",
+        "last_scraped": "2026-12-10T21:57:04.844757+00:00",
         "last_price_check": "2026-06-18T10:20:17.897963+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -1087,13 +1087,13 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogageneve.com/pricing",
-        "last_checked": "2026-12-07T18:15:26.884067+00:00"
+        "last_checked": "2026-12-10T21:57:12.756489+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:15:18.198544+00:00",
+      "last_scraped": "2026-12-10T21:57:05.668814+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:15:26.884118+00:00",
-        "last_price_check": "2026-12-07T18:15:26.884118+00:00",
+        "last_scraped": "2026-12-10T21:57:12.756550+00:00",
+        "last_price_check": "2026-12-10T21:57:12.756550+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -1147,9 +1147,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:15:33.212531+00:00",
+      "last_scraped": "2026-12-10T21:57:18.285903+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:16:11.443628+00:00",
+        "last_scraped": "2026-12-10T21:57:54.702360+00:00",
         "last_price_check": "2026-03-27T17:27:06.582795+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -1165,7 +1165,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogasha.ch/",
-        "last_checked": "2026-12-07T18:16:11.443612+00:00"
+        "last_checked": "2026-12-10T21:57:54.702340+00:00"
       }
     },
     {
@@ -1202,9 +1202,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:16:13.057530+00:00",
+      "last_scraped": "2026-12-10T21:57:56.240904+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:16:16.725736+00:00",
+        "last_scraped": "2026-12-10T21:57:59.209482+00:00",
         "last_price_check": "2026-03-27T17:27:19.641178+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -1220,7 +1220,7 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.laperledeletre.com/page-vierge-1",
-        "last_checked": "2026-12-07T18:16:16.725722+00:00"
+        "last_checked": "2026-12-10T21:57:59.209464+00:00"
       }
     }
   ]

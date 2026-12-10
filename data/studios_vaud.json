@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T18:34:36.989711+00:00",
+  "last_updated": "2026-12-10T22:30:07.959972+00:00",
   "studios": [
     {
       "id": "ooom-lausanne",
@@ -48,14 +48,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://ooom.ch/prix",
-        "last_checked": "2026-12-07T18:31:17.897525+00:00",
+        "last_checked": "2026-12-10T22:23:56.663029+00:00",
         "abo": 20.0
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:31:00.654220+00:00",
+      "last_scraped": "2026-12-10T22:23:42.029735+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:31:17.897577+00:00",
-        "last_price_check": "2026-12-07T18:31:17.897577+00:00",
+        "last_scraped": "2026-12-10T22:23:56.663076+00:00",
+        "last_price_check": "2026-12-10T22:23:56.663076+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -129,11 +129,11 @@
         "drop_in": 30,
         "verified": true,
         "source": "https://nuevalunayoga.ch",
-        "last_checked": "2026-12-07T18:31:46.658308+00:00",
+        "last_checked": "2026-12-10T22:24:21.470456+00:00",
         "notes": "5-pack CHF 140. 20-pack CHF 480. Unlimited 3mo CHF 450, 6mo CHF 840."
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:31:20.382477+00:00",
+      "last_scraped": "2026-12-10T22:23:58.455087+00:00",
       "detected_booking_links": [
         {
           "platform": "mindbody",
@@ -141,7 +141,7 @@
         }
       ],
       "_meta": {
-        "last_scraped": "2026-12-07T18:31:46.658324+00:00",
+        "last_scraped": "2026-12-10T22:24:21.470478+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [
@@ -206,9 +206,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:31:47.016430+00:00",
+      "last_scraped": "2026-12-10T22:24:21.610382+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:31:52.412575+00:00",
+        "last_scraped": "2026-12-10T22:24:26.008687+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -264,14 +264,14 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogaworks-lausanne.ch",
-        "last_checked": "2026-12-07T18:32:02.736954+00:00",
+        "last_checked": "2026-12-10T22:24:33.021650+00:00",
         "abo": 80.0
       },
       "scrape_status": "no_data",
       "last_scraped": "2026-08-17T07:09:50.666393+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:32:02.737023+00:00",
-        "last_price_check": "2026-12-07T18:32:02.737023+00:00",
+        "last_scraped": "2026-12-10T22:24:33.021738+00:00",
+        "last_price_check": "2026-12-10T22:24:33.021738+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -329,10 +329,10 @@
       "lng": 6.6275,
       "active": true,
       "classes": [],
-      "scrape_status": "scraped",
+      "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-12-07T18:32:28.266599+00:00",
-        "last_price_check": "2026-12-07T18:32:28.266599+00:00",
+        "last_scraped": "2026-12-10T22:24:52.058204+00:00",
+        "last_price_check": "2026-12-10T22:24:52.058204+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
@@ -352,7 +352,7 @@
         "drop_in": 40,
         "verified": true,
         "source": "https://yogaflame.ch/prices",
-        "last_checked": "2026-12-07T18:32:28.266553+00:00",
+        "last_checked": "2026-12-10T22:24:52.058158+00:00",
         "notes": "15% discount for students/seniors/disability"
       }
     },
@@ -457,12 +457,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://myogastudio.ch/schedule-of-classes/classes-and-prices/",
-        "last_checked": "2026-12-07T18:32:43.281081+00:00"
+        "last_checked": "2026-12-10T22:25:03.822172+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:32:30.420528+00:00",
+      "last_scraped": "2026-12-10T22:24:55.382559+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:32:43.281098+00:00",
+        "last_scraped": "2026-12-10T22:25:03.822189+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -521,7 +521,7 @@
       "classes": [],
       "scrape_status": "no_data",
       "_meta": {
-        "last_scraped": "2026-12-07T18:32:48.750304+00:00",
+        "last_scraped": "2026-12-10T22:25:07.726863+00:00",
         "last_price_check": null,
         "scrape_status": "no_data",
         "booking_links": [],
@@ -534,7 +534,7 @@
         "currency": "CHF",
         "verified": false,
         "source": "https://www.ashtanga-yoga-lausanne.com/tarifs-cours-yoga-lausanne",
-        "last_checked": "2026-12-07T18:32:48.750285+00:00",
+        "last_checked": "2026-12-10T22:25:07.726843+00:00",
         "notes": "Subscription tiers: CHF 260, 490, 940, 1800"
       },
       "last_scraped": "2026-04-06T16:37:02.969734+00:00"
@@ -581,9 +581,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:32:49.291224+00:00",
+      "last_scraped": "2026-12-10T22:25:08.102317+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:32:54.728632+00:00",
+        "last_scraped": "2026-12-10T22:25:11.984223+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -600,7 +600,7 @@
         "drop_in": 35,
         "verified": true,
         "source": "https://imyoga.ch",
-        "last_checked": "2026-12-07T18:32:54.728612+00:00"
+        "last_checked": "2026-12-10T22:25:11.984208+00:00"
       }
     },
     {
@@ -643,9 +643,9 @@
       "active": true,
       "classes": [],
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:33:00.824207+00:00",
+      "last_scraped": "2026-12-10T22:25:12.717285+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:33:23.215338+00:00",
+        "last_scraped": "2026-12-10T22:25:18.255047+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -661,7 +661,7 @@
         "ten_pack": 350,
         "verified": true,
         "source": "https://vivre-le-yoga.ch",
-        "last_checked": "2026-12-07T18:33:23.215320+00:00",
+        "last_checked": "2026-12-10T22:25:18.255029+00:00",
         "notes": "1x/wk 12 weeks CHF 360. 2x/wk CHF 540. Online 10-pack CHF 230. Drop-in online CHF 25."
       }
     },
@@ -721,12 +721,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://yogamoves.blueleaf.ch/en/subscriptions/",
-        "last_checked": "2026-12-07T18:33:31.431692+00:00"
+        "last_checked": "2026-12-10T22:25:23.860914+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:33:24.503032+00:00",
+      "last_scraped": "2026-12-10T22:25:19.045690+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:33:31.431711+00:00",
+        "last_scraped": "2026-12-10T22:25:23.860934+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -792,13 +792,13 @@
         "trial": 20,
         "verified": true,
         "source": "https://yogacenter.ch",
-        "last_checked": "2026-12-07T18:34:09.339358+00:00",
+        "last_checked": "2026-12-10T22:25:57.116068+00:00",
         "notes": "12-pack CHF 350, 24-pack CHF 595, 36-pack CHF 720."
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:33:34.356478+00:00",
+      "last_scraped": "2026-12-10T22:25:26.394996+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:34:09.339377+00:00",
+        "last_scraped": "2026-12-10T22:25:57.116092+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
@@ -891,17 +891,18 @@
       "lng": 6.848,
       "active": true,
       "classes": [],
-      "scrape_status": "no_data",
+      "scrape_status": "scraped",
       "_meta": {
-        "last_scraped": "2026-12-07T18:34:13.850536+00:00",
+        "last_scraped": "2026-12-10T22:26:39.883594+00:00",
         "last_price_check": null,
-        "scrape_status": "no_data",
+        "scrape_status": "scraped",
         "booking_links": [],
         "source_urls": {
           "website": "https://www.caroledalmas.com/",
           "schedule": "https://www.caroledalmas.com/"
         }
-      }
+      },
+      "last_scraped": "2026-12-10T22:26:00.571019+00:00"
     },
     {
       "id": "sundora-shala-pully",
@@ -947,10 +948,10 @@
       "lng": 6.662,
       "active": true,
       "classes": [],
-      "scrape_status": "scraped",
+      "scrape_status": "no_data",
       "last_scraped": "2026-12-07T18:34:15.356720+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:34:24.360957+00:00",
+        "last_scraped": "2026-12-10T22:29:57.214926+00:00",
         "last_price_check": "2026-12-07T18:34:24.360957+00:00",
         "scrape_status": "scraped",
         "booking_links": [],
@@ -966,7 +967,7 @@
         "drop_in": 35,
         "verified": true,
         "source": "https://www.sundorashala.com",
-        "last_checked": "2026-12-07T18:34:24.360892+00:00",
+        "last_checked": "2026-12-10T22:29:57.214911+00:00",
         "card_10": 155.0,
         "monthly": 155.0,
         "trial": 120.0
@@ -1014,12 +1015,12 @@
         "currency": "CHF",
         "verified": true,
         "source": "https://www.yogapourtous-nyon.ch/tarifs/",
-        "last_checked": "2026-12-07T18:34:36.989689+00:00"
+        "last_checked": "2026-12-10T22:30:07.959951+00:00"
       },
       "scrape_status": "scraped",
-      "last_scraped": "2026-12-07T18:34:25.645916+00:00",
+      "last_scraped": "2026-12-10T22:29:58.112443+00:00",
       "_meta": {
-        "last_scraped": "2026-12-07T18:34:36.989705+00:00",
+        "last_scraped": "2026-12-10T22:30:07.959966+00:00",
         "last_price_check": null,
         "scrape_status": "scraped",
         "booking_links": [],
